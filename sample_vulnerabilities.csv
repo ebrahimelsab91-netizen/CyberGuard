@@ -1,0 +1,5 @@
+id,title,description,severity,risk_score,status,sla_days,exposure,exploitability,owner,asset_id,discovered_date,target_date,proof
+VULN-2001,Unauthenticated SSRF in Webhook Processor,Server-Side Request Forgery allows accessing internal metadata service.,3,58.5,0,2,5,4,Cloud Security,ASSET-001,2026-11-20,2026-11-26,GET /api/webhook?url=http://169.254.169.254/latest/meta-data/ returns AWS credentials.
+VULN-2002,Hardcoded JWT Secret in Auth Module,Authentication tokens signed using default HMAC secret key.,2,44.0,1,6,4,3,DevOps Team,ASSET-002,2026-11-19,2026-12-01,Extracted secret "secret123" from client bundle.
+VULN-2003,Cross-Site Scripting (Stored) in Comment Feed,Stored XSS payload executes arbitrary JS in user browser context.,1,22.5,0,15,2,2,Frontend Team,ASSET-002,2026-11-21,2026-12-10,<script>alert(document.cookie)</script> stored and rendered.
+VULN-2004,Outdated OpenSSL Library with CVE-2022-0778,Denial of Service vulnerability in BN_mod_sqrt parsing crafted certificates.,2,35.0,2,20,3,2,SecOps Ops,ASSET-001,2026-11-10,2026-12-15,OpenSSL 1.1.1m installed on bastion gateway.

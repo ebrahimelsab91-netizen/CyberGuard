@@ -1,0 +1,66 @@
+{
+    "cmake.cmakePath": "C:/Program Files/CMake/bin/cmake.exe",
+    "cmake.configureSettings": {
+        "CMAKE_PREFIX_PATH": "C:/Qt/6.8.0/msvc2022_64",
+        "CMAKE_EXPORT_COMPILE_COMMANDS": true
+    },
+    "cmake.buildDirectory": "${workspaceFolder}/build",
+    "cmake.sourceDirectory": "${workspaceFolder}",
+    "cmake.generator": "Ninja",
+    "cmake.configureOnOpen": false,
+    "cmake.automaticReconfigure": false,
+    "cmake.configureOnEdit": false,
+    "terminal.integrated.env.windows": {
+        "QTDIR": "C:/Qt/6.8.0/msvc2022_64",
+        "CMAKE_PREFIX_PATH": "C:/Qt/6.8.0/msvc2022_64"
+    },
+    "files.associations": {
+        "*.h": "cpp",
+        "*.cpp": "cpp",
+        "QApplication": "cpp"
+    },
+    "C_Cpp.default.compileCommands": "${workspaceFolder}/build/compile_commands.json",
+    "C_Cpp.default.compilerPath": "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe",
+    "C_Cpp.default.intelliSenseMode": "windows-msvc-x64",
+    "C_Cpp.default.cppStandard": "c++17",
+    "C_Cpp.default.includePath": [
+        "${workspaceFolder}/src",
+        "${workspaceFolder}/src/**",
+        "${workspaceFolder}/build/CyberGuard_autogen/include",
+        "C:/Qt/6.8.0/msvc2022_64/include",
+        "C:/Qt/6.8.0/msvc2022_64/include/QtCore",
+        "C:/Qt/6.8.0/msvc2022_64/include/QtGui",
+        "C:/Qt/6.8.0/msvc2022_64/include/QtWidgets",
+        "C:/Qt/6.8.0/msvc2022_64/include/QtSql",
+        "C:/Qt/6.8.0/msvc2022_64/include/QtNetwork"
+    ],
+    "C_Cpp.default.defines": [
+        "UNICODE",
+        "_UNICODE",
+        "QT_CORE_LIB",
+        "QT_GUI_LIB",
+        "QT_WIDGETS_LIB",
+        "QT_SQL_LIB",
+        "QT_NETWORK_LIB"
+    ],
+    "c-cpp-flylint.enable": false,
+    "c-cpp-flylint.flawfinder.enable": false,
+    "c-cpp-flylint.flexelint.enable": false,
+    "c-cpp-flylint.cppcheck.enable": false,
+    "c-cpp-flylint.clang.enable": false,
+    "c-cpp-flylint.lizard.enable": false,
+    "cSpell.words": [
+        "autogen",
+        "cyberguard",
+        "CyberGuard",
+        "QtWidgets",
+        "secops",
+        "vuln",
+        "Vulns"
+    ],
+    "code-runner.fileDirectoryAsCwd": false,
+    "code-runner.runInTerminal": true,
+    "code-runner.executorMap": {
+        "cpp": "cmd /c run.bat"
+    }
+}

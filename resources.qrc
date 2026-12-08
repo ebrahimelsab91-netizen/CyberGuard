@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/">
+        <file>assets/innovation_university_logo.png</file>
+    </qresource>
+</RCC>

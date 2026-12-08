@@ -1,0 +1,22 @@
+# Build & IDE directories
+build/
+out/
+.vs/
+CMakeUserPresets.json
+
+# Compiled binaries & objects
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.dll
+
+# Runtime database & quarantine vault
+*.db
+*.db-wal
+*.db-shm
+.quarantine/
+
+# Local study guide docs (optional)
+*.docx
